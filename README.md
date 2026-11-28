@@ -18,8 +18,7 @@ Busco mi primera pasantía en desarrollo de software e IT, con interés en ciber
 (Los agregaremos cuando subas los de la carrera)
 
 ## Contacto
-- LinkedIn: [tu enlace]
-- Correo: [tu correo profesional]
+- LinkedIn: www.linkedin.com/in/santinolucero
 
 <!--
 **santilucero100/santilucero100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
